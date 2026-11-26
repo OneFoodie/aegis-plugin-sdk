@@ -1,0 +1,9 @@
+{
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "description": "读取 channel0 电压并判断是否在 4750~5250 mV 内",
+  "author": "Aegis plugin sdk",
+  "capabilities": ["voltage", "demo"],
+  "entry": ["python", "check.py"],
+  "timeoutMs": 3000
+}

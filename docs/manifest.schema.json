@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Aegis plugin manifest (v2)",
+  "type": "object",
+  "required": ["entry"],
+  "additionalProperties": false,
+  "properties": {
+    "apiVersion": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1,
+      "default": 1,
+      "description": "清单/协议版本；当前只支持 1"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "default": "1.0.0",
+      "description": "插件自身版本"
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "一句话说明"
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 100,
+      "description": "作者或维护团队"
+    },
+    "capabilities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_-]+$"
+      },
+      "description": "能力标签，便于检索与复用"
+    },
+    "entry": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "启动命令数组；第一项为可执行文件"
+    },
+    "timeoutMs": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 60000,
+      "default": 5000,
+      "description": "单次调用默认超时"
+    }
+  }
+}

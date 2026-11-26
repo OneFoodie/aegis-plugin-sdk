@@ -1,0 +1,9 @@
+{
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "description": "C++17 示例：按 channel0 电压判断规格（无第三方依赖）",
+  "author": "Aegis plugin sdk",
+  "capabilities": ["voltage", "demo"],
+  "entry": ["build/voltage_check"],
+  "timeoutMs": 3000
+}

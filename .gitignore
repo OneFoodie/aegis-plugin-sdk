@@ -1,0 +1,15 @@
+# 构建产物
+build/
+**/build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE / 系统
+.vs/
+.vscode/
+.idea/
+*.user
+Thumbs.db
